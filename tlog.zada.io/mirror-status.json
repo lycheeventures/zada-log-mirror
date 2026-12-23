@@ -1,12 +1,12 @@
 {
  "origin": "tlog.zada.io",
  "url": "https://tlog.zada.io",
- "size": 456,
- "root": "WbaosDwBv//nt9A82p343akbzvMHAaiDO4YRwBYImEU=",
- "previous_size": 393,
- "tiles": 5,
- "downloaded": 3,
+ "size": 604,
+ "root": "bM9h/ZMg4fJvggv2aI2Oaj6xfasUE4Aga+68MBElV14=",
+ "previous_size": 456,
+ "tiles": 7,
+ "downloaded": 5,
  "reused_from_copy": 2,
- "verified_at": "2026-12-22T18:16:16Z",
+ "verified_at": "2026-12-23T18:24:16Z",
  "verified": true
 }
